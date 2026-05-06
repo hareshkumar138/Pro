@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NLP-Driven Cross-Modal Intelligence System for Propaganda, Bias & Media Authenticity Detection with Explainable AI">
+    <title>NLP-Driven Cross-Modal Intelligence System</title>
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== LANDING PAGE ==================== -->
+    <section class="landing-page" id="landingPage">
+        <div class="landing-bg">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+            <div class="grid-overlay"></div>
+        </div>
+
+        <nav class="landing-nav">
+            <div class="nav-logo">
+                <i class='bx bx-brain'></i>
+                <span>CrossModal<strong>AI</strong></span>
+            </div>
+            <div class="nav-links">
+                <a href="#pillars">Architecture</a>
+                <a href="#tech">Tech Stack</a>
+                <a href="#demo-section">Demo</a>
+                <button class="nav-cta" id="goToDashboard">Launch Dashboard <i class='bx bx-right-arrow-alt'></i></button>
+            </div>
+            <button class="mobile-nav-toggle" id="mobileNavToggle"><i class='bx bx-menu'></i></button>
+        </nav>
+
+        <!-- Hero -->
+        <div class="hero">
+            <div class="hero-badge">
+                <i class='bx bx-shield-quarter'></i>
+                Real-Time Explainable Multimodal Credibility Engine
+            </div>
+            <h1 class="hero-title">
+                NLP-Driven Cross-Modal<br>
+                <span class="gradient-text">Intelligence System</span>
+            </h1>
+            <p class="hero-subtitle">
+                Propaganda, Bias & Media Authenticity Detection with<br>
+                <strong>Explainable AI (XAI)</strong> and <strong>Regional Language Support</strong>
+            </p>
+            <div class="hero-actions">
+                <button class="btn-primary" id="heroLaunchBtn">
+                    <i class='bx bx-play-circle' style="font-size:24px"></i> Launch Dashboard
+                </button>
+                <a href="#pillars" class="btn-secondary">
+                    <i class='bx bx-info-circle'></i> How It Works
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-number">3</span>
+                    <span class="hero-stat-label">Languages</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">4</span>
+                    <span class="hero-stat-label">AI Pillars</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">XAI</span>
+                    <span class="hero-stat-label">Explainable</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4 Pillars Section -->
+        <div class="pillars-section" id="pillars">
+            <div class="section-header">
+                <span class="section-badge">System Architecture</span>
+                <h2>The 4 Pillars</h2>
+                <p>Our multi-layered approach to detecting misinformation across modalities</p>
+            </div>
+            <div class="pillars-grid">
+                <div class="pillar-card" data-pillar="1">
+                    <div class="pillar-number">01</div>
+                    <div class="pillar-icon"><i class='bx bx-data'></i></div>
+                    <h3>Multimodal Data Ingestion</h3>
+                    <p>Acquires data from news articles, social media, images, and videos. Preprocesses via tokenization, image resizing, and video frame extraction.</p>
+                    <div class="pillar-tags">
+                        <span>News Articles</span>
+                        <span>Social Media</span>
+                        <span>Images</span>
+                        <span>Videos</span>
+                    </div>
+                </div>
+                <div class="pillar-card" data-pillar="2">
+                    <div class="pillar-number">02</div>
+                    <div class="pillar-icon"><i class='bx bx-text'></i></div>
+                    <h3>Linguistic Intelligence Engine</h3>
+                    <p>Uses NLP techniques — POS Tagging, NER, and Sentiment Analysis — to detect propaganda techniques (emotional appeal, exaggeration) and political bias.</p>
+                    <div class="pillar-tags">
+                        <span>POS Tagging</span>
+                        <span>NER</span>
+                        <span>Sentiment</span>
+                        <span>Propaganda</span>
+                    </div>
+                </div>
+                <div class="pillar-card" data-pillar="3">
+                    <div class="pillar-number">03</div>
+                    <div class="pillar-icon"><i class='bx bx-image-alt'></i></div>
+                    <h3>Visual & Temporal Forensic Module</h3>
+                    <p>Analyzes images for manipulation artifacts and videos for deepfake anomalies using CNN models like EfficientNet.</p>
+                    <div class="pillar-tags">
+                        <span>CNN</span>
+                        <span>EfficientNet</span>
+                        <span>Deepfake</span>
+                        <span>Forensics</span>
+                    </div>
+                </div>
+                <div class="pillar-card" data-pillar="4">
+                    <div class="pillar-number">04</div>
+                    <div class="pillar-icon"><i class='bx bx-git-merge'></i></div>
+                    <h3>Cross-Modal Fusion & XAI Engine</h3>
+                    <p>The "Brain" — combines text and visual results using Fusion models and Explainable AI (SHAP/LIME) for a credibility score (0–100) with human-readable explanations.</p>
+                    <div class="pillar-tags">
+                        <span>SHAP</span>
+                        <span>LIME</span>
+                        <span>Fusion</span>
+                        <span>XAI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tech Stack Section -->
+        <div class="tech-section" id="tech">
+            <div class="section-header">
+                <span class="section-badge">Technologies</span>
+                <h2>Tech Stack</h2>
+                <p>Built with cutting-edge AI/ML frameworks and models</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <div class="tech-icon"><i class='bx bxl-python'></i></div>
+                    <span>Python</span>
+                    <small>Backend</small>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon"><i class='bx bx-layout'></i></div>
+                    <span>Streamlit</span>
+                    <small>Dashboard</small>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon"><i class='bx bx-brain'></i></div>
+                    <span>BERT</span>
+                    <small>NLP Model</small>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon"><i class='bx bx-globe'></i></div>
+                    <span>IndicBERT</span>
+                    <small>Regional NLP</small>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon"><i class='bx bx-scan'></i></div>
+                    <span>EfficientNet</span>
+                    <small>Vision CNN</small>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon"><i class='bx bx-git-merge'></i></div>
+                    <span>Transformer</span>
+                    <small>Fusion</small>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon"><i class='bx bx-bar-chart-alt-2'></i></div>
+                    <span>SHAP</span>
+                    <small>Explainability</small>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon"><i class='bx bx-target-lock'></i></div>
+                    <span>LIME</span>
+                    <small>Explainability</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- Regional Language Section -->
+        <div class="regional-section" id="regional">
+            <div class="section-header">
+                <span class="section-badge">Unique Feature</span>
+                <h2>Regional Language Support</h2>
+                <p>Solving misinformation in Indian regional languages using multilingual models</p>
+            </div>
+            <div class="lang-cards">
+                <div class="lang-card">
+                    <div class="lang-flag">EN</div>
+                    <h3>English</h3>
+                    <p>Full BERT-based analysis</p>
+                    <span class="lang-model">BERT / mBERT</span>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-flag">தமி</div>
+                    <h3>Tamil</h3>
+                    <p>Regional bias tracking</p>
+                    <span class="lang-model">IndicBERT / mBERT</span>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-flag">हिं</div>
+                    <h3>Hindi</h3>
+                    <p>Propaganda detection</p>
+                    <span class="lang-model">IndicBERT / mBERT</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Demo Teaser -->
+        <div class="demo-teaser" id="demo-section">
+            <div class="section-header">
+                <span class="section-badge">Live Demo</span>
+                <h2>See It In Action</h2>
+                <p>Input a URL, text, or file — get instant multimodal credibility analysis</p>
+            </div>
+            <div class="demo-flow">
+                <div class="flow-step">
+                    <div class="flow-icon"><i class='bx bx-link'></i></div>
+                    <span>Input URL / Text / File</span>
+                </div>
+                <div class="flow-arrow"><i class='bx bx-right-arrow-alt'></i></div>
+                <div class="flow-step">
+                    <div class="flow-icon"><i class='bx bx-cog'></i></div>
+                    <span>Extract Features</span>
+                </div>
+                <div class="flow-arrow"><i class='bx bx-right-arrow-alt'></i></div>
+                <div class="flow-step">
+                    <div class="flow-icon"><i class='bx bx-shield-quarter'></i></div>
+                    <span>Show Risk Levels</span>
+                </div>
+                <div class="flow-arrow"><i class='bx bx-right-arrow-alt'></i></div>
+                <div class="flow-step">
+                    <div class="flow-icon"><i class='bx bx-bulb'></i></div>
+                    <span>Why It's Fake (XAI)</span>
+                </div>
+            </div>
+            <button class="btn-primary large" id="launchDemoBtn">
+                <i class='bx bx-rocket'></i> Launch Dashboard
+            </button>
+        </div>
+
+        <!-- Footer -->
+        <footer class="landing-footer">
+            <p>&copy; 2026 CrossModalAI — NLP-Driven Media Detection System | Semester Project</p>
+        </footer>
+    </section>
+
+
+    <!-- ==================== DASHBOARD PAGE ==================== -->
+    <section class="dashboard-page" id="dashboardPage">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <i class='bx bx-brain'></i>
+                    <span>CrossModal<strong>AI</strong></span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-section="analyze" id="navAnalyze">
+                    <i class='bx bx-search-alt-2'></i><span>Analyze</span>
+                </a>
+                <a href="#" class="nav-item" data-section="results" id="navResults">
+                    <i class='bx bx-bar-chart'></i><span>Results</span>
+                </a>
+                <a href="#" class="nav-item" data-section="history" id="navHistory">
+                    <i class='bx bx-history'></i><span>History</span>
+                </a>
+                <a href="#" class="nav-item" data-section="extension" id="navExtension">
+                    <i class='bx bx-extension'></i><span>Extension</span>
+                </a>
+            </nav>
+            <div class="sidebar-bottom">
+                <button class="back-btn" id="backToLanding">
+                    <i class='bx bx-arrow-back'></i><span>Back to Home</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main -->
+        <main class="dash-main" id="dashMain">
+            <!-- Topbar -->
+            <header class="dash-topbar">
+                <button class="topbar-menu" id="topbarMenu"><i class='bx bx-menu'></i></button>
+                <h1 id="dashTitle">Analyze Content</h1>
+                <div class="topbar-right">
+                    <div class="lang-selector">
+                        <i class='bx bx-globe'></i>
+                        <select id="langSelect">
+                            <option value="en">English</option>
+                            <option value="ta">Tamil (தமிழ்)</option>
+                            <option value="hi">Hindi (हिन्दी)</option>
+                        </select>
+                    </div>
+                    <button class="theme-btn" id="themeBtn"><i class='bx bx-moon'></i></button>
+                </div>
+            </header>
+
+            <!-- SECTION: Analyze -->
+            <div class="dash-section active" id="sectionAnalyze">
+                <!-- Input Card -->
+                <div class="input-card">
+                    <div class="input-card-header">
+                        <h2><i class='bx bx-upload'></i> Input Data</h2>
+                        <div class="input-tabs">
+                            <button class="input-tab active" data-tab="text"><i class='bx bx-text'></i> Text</button>
+                            <button class="input-tab" data-tab="url"><i class='bx bx-link'></i> URL</button>
+                            <button class="input-tab" data-tab="image"><i class='bx bx-image'></i> Image</button>
+                        </div>
+                    </div>
+                    <div class="input-card-body">
+                        <!-- Text Tab -->
+                        <div class="tab-content active" id="tabText">
+                            <textarea id="textInput" placeholder="Paste news article, social media post, or any media content here for analysis..." rows="7"></textarea>
+                            <div class="input-meta">
+                                <span id="charCounter">0 characters</span>
+                                <span class="detected-lang" id="detectedLang"></span>
+                            </div>
+                        </div>
+                        <!-- URL Tab -->
+                        <div class="tab-content" id="tabUrl">
+                            <div class="url-box">
+                                <i class='bx bx-link'></i>
+                                <input type="url" id="urlInput" placeholder="https://example.com/news-article">
+                            </div>
+                            <p class="input-hint">Enter the URL of a news article or social media post</p>
+                        </div>
+                        <!-- Image Tab -->
+                        <div class="tab-content" id="tabImage">
+                            <div class="image-upload" id="imageUpload">
+                                <i class='bx bx-cloud-upload'></i>
+                                <p>Drag & drop an image or <span class="upload-link">browse</span></p>
+                                <small>Supports JPG, PNG, WebP</small>
+                                <input type="file" id="imageInput" accept="image/*" hidden>
+                            </div>
+                            <div class="image-preview hidden" id="imagePreview">
+                                <img id="previewImg" alt="Preview">
+                                <button class="remove-img" id="removeImg"><i class='bx bx-x'></i></button>
+                            </div>
+                        </div>
+
+                        <button class="analyze-btn" id="analyzeBtn">
+                            <i class='bx bx-analyse'></i>
+                            <span>Run Multimodal Analysis</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quick Sample Buttons -->
+                <div class="samples-bar">
+                    <span class="samples-label">Try a sample:</span>
+                    <button class="sample-btn" data-sample="propaganda">🔴 Propaganda</button>
+                    <button class="sample-btn" data-sample="biased">🟡 Biased</button>
+                    <button class="sample-btn" data-sample="credible">🟢 Credible</button>
+                    <button class="sample-btn" data-sample="tamil">தமிழ் Sample</button>
+                    <button class="sample-btn" data-sample="hindi">हिन्दी Sample</button>
+                </div>
+            </div>
+
+            <!-- SECTION: Results -->
+            <div class="dash-section" id="sectionResults">
+                <!-- Credibility Score Hero -->
+                <div class="score-hero" id="scoreHero">
+                    <div class="score-ring-container">
+                        <svg class="score-ring" viewBox="0 0 200 200">
+                            <circle cx="100" cy="100" r="88" class="ring-bg"></circle>
+                            <circle cx="100" cy="100" r="88" class="ring-fill" id="ringFill"></circle>
+                        </svg>
+                        <div class="score-inner">
+                            <span class="score-number" id="scoreNumber">0</span>
+                            <span class="score-label">Credibility</span>
+                        </div>
+                    </div>
+                    <div class="score-info">
+                        <div class="risk-badge" id="riskBadge">
+                            <i class='bx bx-shield-quarter'></i>
+                            <span id="riskLabel">Analyzing...</span>
+                        </div>
+                        <h2 id="verdictTitle">Results will appear here</h2>
+                        <p id="verdictSummary">Run an analysis to see the multimodal credibility assessment.</p>
+                    </div>
+                </div>
+
+                <!-- 4 Pillar Results -->
+                <div class="pillar-results">
+                    <h3 class="results-section-title"><i class='bx bx-layer'></i> Pillar-by-Pillar Breakdown</h3>
+                    <div class="pillar-results-grid">
+                        <!-- Pillar 1: Data Ingestion -->
+                        <div class="pillar-result-card">
+                            <div class="prc-header">
+                                <div class="prc-icon ingestion"><i class='bx bx-data'></i></div>
+                                <div>
+                                    <h4>Data Ingestion</h4>
+                                    <span class="prc-status" id="p1Status">Pending</span>
+                                </div>
+                            </div>
+                            <div class="prc-body" id="p1Body">
+                                <div class="prc-placeholder">Run analysis to see results</div>
+                            </div>
+                        </div>
+                        <!-- Pillar 2: Linguistic Intelligence -->
+                        <div class="pillar-result-card">
+                            <div class="prc-header">
+                                <div class="prc-icon linguistic"><i class='bx bx-text'></i></div>
+                                <div>
+                                    <h4>Linguistic Intelligence</h4>
+                                    <span class="prc-status" id="p2Status">Pending</span>
+                                </div>
+                            </div>
+                            <div class="prc-body" id="p2Body">
+                                <div class="prc-placeholder">Run analysis to see results</div>
+                            </div>
+                        </div>
+                        <!-- Pillar 3: Visual Forensics -->
+                        <div class="pillar-result-card">
+                            <div class="prc-header">
+                                <div class="prc-icon visual"><i class='bx bx-image-alt'></i></div>
+                                <div>
+                                    <h4>Visual Forensics</h4>
+                                    <span class="prc-status" id="p3Status">Pending</span>
+                                </div>
+                            </div>
+                            <div class="prc-body" id="p3Body">
+                                <div class="prc-placeholder">Run analysis to see results</div>
+                            </div>
+                        </div>
+                        <!-- Pillar 4: Fusion & XAI -->
+                        <div class="pillar-result-card full-width">
+                            <div class="prc-header">
+                                <div class="prc-icon fusion"><i class='bx bx-git-merge'></i></div>
+                                <div>
+                                    <h4>Cross-Modal Fusion & XAI</h4>
+                                    <span class="prc-status" id="p4Status">Pending</span>
+                                </div>
+                            </div>
+                            <div class="prc-body" id="p4Body">
+                                <div class="prc-placeholder">Run analysis to see results</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- XAI Explanation -->
+                <div class="xai-section" id="xaiSection">
+                    <h3 class="results-section-title"><i class='bx bx-bulb'></i> Explainable AI — Why This Verdict?</h3>
+                    <div class="xai-card" id="xaiCard">
+                        <div class="xai-placeholder">Explanations will appear after analysis</div>
+                    </div>
+                </div>
+
+                <!-- Feature Importance (SHAP-like) -->
+                <div class="shap-section" id="shapSection">
+                    <h3 class="results-section-title"><i class='bx bx-bar-chart-alt-2'></i> Feature Importance (SHAP-style)</h3>
+                    <div class="shap-bars" id="shapBars">
+                        <div class="prc-placeholder">Feature importance will appear after analysis</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION: History -->
+            <div class="dash-section" id="sectionHistory">
+                <div class="history-top">
+                    <h2><i class='bx bx-history'></i> Analysis History</h2>
+                    <button class="clear-btn" id="clearHistBtn"><i class='bx bx-trash'></i> Clear</button>
+                </div>
+                <div class="history-list" id="historyList">
+                    <div class="empty-state">
+                        <i class='bx bx-ghost'></i>
+                        <p>No analysis history yet</p>
+                        <span>Run your first analysis to see results here</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION: Browser Extension -->
+            <div class="dash-section" id="sectionExtension">
+                <div class="ext-mockup-container">
+                    <div class="section-header" style="text-align:center;margin-bottom:32px;">
+                        <span class="section-badge">Planned Feature</span>
+                        <h2>Browser Extension</h2>
+                        <p>Real-time credibility alerts while browsing news websites</p>
+                    </div>
+                    <div class="ext-mockup">
+                        <div class="ext-header">
+                            <div class="ext-logo">
+                                <i class='bx bx-brain'></i>
+                                <span>CrossModalAI</span>
+                            </div>
+                            <div class="ext-status-dot online"></div>
+                        </div>
+                        <div class="ext-url-bar">
+                            <i class='bx bx-link'></i>
+                            <span>www.example-news.com/breaking-story</span>
+                        </div>
+                        <div class="ext-result">
+                            <div class="ext-score-ring">
+                                <svg viewBox="0 0 80 80">
+                                    <circle cx="40" cy="40" r="34" class="ext-ring-bg"></circle>
+                                    <circle cx="40" cy="40" r="34" class="ext-ring-fill"></circle>
+                                </svg>
+                                <span class="ext-score-val">34</span>
+                            </div>
+                            <div class="ext-verdict">
+                                <span class="ext-risk high">HIGH RISK</span>
+                                <p>Propaganda techniques detected</p>
+                            </div>
+                        </div>
+                        <div class="ext-flags">
+                            <div class="ext-flag danger"><i class='bx bx-error'></i> Emotional manipulation</div>
+                            <div class="ext-flag danger"><i class='bx bx-error'></i> No sources cited</div>
+                            <div class="ext-flag warning"><i class='bx bx-error-alt'></i> Clickbait headline</div>
+                            <div class="ext-flag safe"><i class='bx bx-check'></i> No image tampering</div>
+                        </div>
+                        <div class="ext-footer">
+                            <button class="ext-detail-btn">View Full Report</button>
+                        </div>
+                    </div>
+                    <p class="ext-note"><i class='bx bx-info-circle'></i> This is a mock UI prototype. The extension will use the same cross-modal analysis engine.</p>
+                </div>
+            </div>
+        </main>
+    </section>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay hidden" id="loadingOverlay">
+        <div class="loading-content">
+            <div class="loading-ring"></div>
+            <h3>Running Multimodal Analysis</h3>
+            <div class="loading-steps">
+                <div class="loading-step active" id="ls1"><i class='bx bx-check-circle'></i> <span>Pillar 1: Data Ingestion</span></div>
+                <div class="loading-step" id="ls2"><i class='bx bx-loader-circle'></i> <span>Pillar 2: Linguistic Intelligence</span></div>
+                <div class="loading-step" id="ls3"><i class='bx bx-loader-circle'></i> <span>Pillar 3: Visual Forensics</span></div>
+                <div class="loading-step" id="ls4"><i class='bx bx-loader-circle'></i> <span>Pillar 4: Cross-Modal Fusion + XAI</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
